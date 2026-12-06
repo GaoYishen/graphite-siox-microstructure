@@ -2,6 +2,12 @@
 
 Rebuild the synthetic negative-electrode geometry used in Figure 13 from its 102 archived ellipsoids. The 0.5C, 1C and 3C cases share this geometry. The cube is 12 µm on each side, with 32 × 32 × 32 voxels at a pitch of 0.375 µm.
 
+## Method provenance
+
+The carbon–binder placement in this project was informed by the surface-growth approach in [electrode_recon](https://gitee.com/drkun-lib/electrode_recon), a three-phase electrode generator by **堃博士@锂想生活 (DrKUN-LIB)**. Its [initialization module](https://gitee.com/drkun-lib/electrode_recon/blob/687ac7d825d68939f803ead73390811c0ffe10fb/electrode_recon/init_structure.py) implements random growth and carbon–binder growth for a single active phase.
+
+For Figure 13, we developed a separate four-phase implementation with assistance from OpenAI Codex. It distinguishes graphite and SiOx particles and preserves pore connectivity during carbon–binder growth. The public example starts from the archived centers, semiaxes and orientations of the 102 particles used in the figure.
+
 ## Run the Figure 13 example
 
 From the repository root with Python 3:
