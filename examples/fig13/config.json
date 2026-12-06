@@ -1,0 +1,10 @@
+{
+  "grid_size": 32,
+  "template_grid_size": 20,
+  "cube_edge_um": 12,
+  "particles": "ellipsoids.json",
+  "graphite_voxels": 17952,
+  "siox_voxels": 3347,
+  "cbd_voxels": 3277,
+  "cbd_seed": 20261020
+}
